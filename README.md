@@ -1,6 +1,6 @@
 # EX01 Developing a Simple Webserver
 
-# Date:
+# Date:09-12-2026
 # AIM:
 To develop a simple webserver to serve html pages and display the configuration details of laptop.
 
@@ -73,6 +73,8 @@ Testing the webserver.
     httpd.serve_forever()
 
 # OUTPUT:
+<img width="1047" height="607" alt="Screenshot 2026-12-09 115410" src="https://github.com/user-attachments/assets/dc7a35c5-bfb9-4311-974f-f3b6240c4f35" />
+
 <img width="1023" height="255" alt="Screenshot 2026-12-09 115232" src="https://github.com/user-attachments/assets/15460273-42fe-4da1-a0ab-4c5a992ca5a8" />
 
 # RESULT:
